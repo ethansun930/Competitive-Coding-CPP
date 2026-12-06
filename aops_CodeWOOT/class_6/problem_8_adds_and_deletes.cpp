@@ -4,11 +4,10 @@ using namespace std;
 
 struct Quer {
     int t, x, y;
-}
+};
 struct DSU {
-    vector<int> parent;
-    
-}
+    vector<int> parent; 
+};
 int main() {
     int N, M, Q;
     cin >> N >> M >> Q;
