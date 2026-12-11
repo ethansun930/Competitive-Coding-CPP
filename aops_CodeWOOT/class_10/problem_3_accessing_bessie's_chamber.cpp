@@ -15,6 +15,8 @@ long long mod_pow(long long a, long long b, long long mod) {
     }
 }
 int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
     long long A, B, C;
     cin >> A >> B >> C;
     A %= C;
