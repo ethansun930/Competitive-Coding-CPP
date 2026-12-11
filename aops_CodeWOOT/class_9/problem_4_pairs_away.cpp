@@ -21,4 +21,4 @@ int main() {
     double ans = K * (1 - power((K - 2)/K, N))/2;
     cout << fixed << setprecision(2) << ans << '\n';
     return 0;
-}j
+}
