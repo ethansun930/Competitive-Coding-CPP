@@ -32,4 +32,5 @@ int main() {
         equ1.second = (equ1.second%C + C)%C;
     }
     cout << equ2.second << '\n';
+    return 0;
 }
