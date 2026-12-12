@@ -21,10 +21,10 @@ int main() {
     }
     else {
         if (C + A > C * M) {
-            cout << ((C + A) * mod_pow(M, W - 1))%1000000007 << '\n';
+            cout << ((C + A)%1000000007 * mod_pow(M, W - 1))%1000000007 << '\n';
         }
         else {
-            cout << C * mod_pow(M, W) << '\n';
+            cout << (C * mod_pow(M, W))%1000000007 << '\n';
         }
     }
     return 0;
