@@ -4,14 +4,13 @@
 #include<set>
 using namespace std;
 
-struct Point {
-    long long x, y;
+long long curr_x;
+struct Seg {
+    long long x1, y1, x2, y2;
+    int id;
 }
-struct Line {
-    Point a, b;
-}
-long long cross(Point a, Point b, Point c) {
-    return (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
+long double eval_y(const Seg& s) {
+    return 
 }
 void solve() {
     int N;
@@ -20,7 +19,7 @@ void solve() {
     for (int i = 0; i < N; i++) {
         cin >> lines[i].a.x >> lines[i].a.y; >> lines[i].b.x >> lines[i].b.y;
     }
-    set<
+    
 }
 int main() {
     int T;
@@ -30,3 +29,9 @@ int main() {
     }
     return 0;
 }
+/*
+s:
+x1, y1
+x2, y2
+y = (y1 - y2)/(x1 - x2)x + y1 - (y1 - y2)/(x1 - x2)x1
+*/
